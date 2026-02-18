@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bridge Architects</title>
+    <style>
+    .start{
+        background-image: url(https://i0.wp.com/www.archi.at/wp-content/uploads/2022/12/h1-port-img-03-e1694620366156.jpg?fit=1100,739&ssl=1);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: relative;
+    }      
+    .hero{
+           padding: 20px 8% ;
+            min-height: 90vh;
+    }
+
+    nav {
+    display: flex;
+    padding: 0px 0px 0px 0px;
+    }
+
+    .log {
+    font-size: 40px;
+    font-weight: bold;
+    color: rgb(247, 246, 246);
+    margin-left: 1px;
+    }
+
+    .nav-links {
+    list-style: none;
+    display: flex;
+    padding-bottom: 10px;
+    gap: 20px;
+    }
+
+    .nav-links a {
+    text-decoration: none;
+    color: rgb(234, 229, 229);
+    font-size: 20px;
+
+}
+        .main-text{
+           position: absolute;
+           bottom: 30px;
+           right: 80px;
+           color: white;
+           
+        }
+        .main-text h2{
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .main-text p{
+            font-size: 15px;
+            letter-spacing: 2px;
+        }
+        .promo{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px;
+        }
+        .promo-text{
+            flex: 1;
+            max-width: 45%;
+        }
+        .promo-text h1{
+            font-size: 1rem;
+            margin-bottom: 20PX;
+        }
+        .promo-text p{
+            font-size: 2rem;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .read-more{
+            font-size: 1rem;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            border-bottom: 2px solid #333;
+            position: absolute;
+            bottom: 85px;
+            margin: 0 10px;
+        }
+        .image{
+            flex: 1;
+            max-width: 45%;
+            position: relative;
+        }
+        .image img{
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .arch{
+            display: flex;
+            justify-content: space-between;
+            padding: 40px;
+            background: #f9f9f9;
+        }
+        .col{
+            flex: 1;
+            margin: 0 20px;
+        }
+       
+        
+        .col h2{
+            font-size: 1.5rem;
+            margin: 15px;
+            color: #333;
+        }
+        .col p{
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #555;
+        }
+        .work{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 40px;
+            background-color: #0f0f0f;
+        }
+        .worktext{
+            flex: 1;
+            max-width: 300px;
+            margin-bottom: 20px;
+        }
+        .worktext h2{
+            font-size: 10px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #ede8e8;
+            letter-spacing: 2px;
+
+        }
+        .worktext p{
+            font-size: 30px;
+            color: #ebe7e7;
+            
+        }
+        .workimage{
+            flex: 2;
+            text-align: center;
+        }
+        .workimage img{
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        .workimage img{
+            transition: transform 0.3s ease;
+        }
+        .workimage img:hover{
+            transform:scale(1.1);
+        }
+        .container{
+            display: flex;
+            height: 500px;
+            width: 100%;
+            
+        }
+        .bar{
+            width: 50%;
+            display: flex;
+            
+    
+        }
+        .verticaltext{
+            width: 25%;
+            height: 100%;
+            border-right: solid 1px gray;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+        .verticaltext p{
+            font-weight: bold;
+            font-size: 25px;
+            transform: rotate(270deg);
+
+        }
+        .center{
+            width: 50%;
+            height: 100%;
+           
+        }
+        .center img{
+           height: 100%;
+           width: 100%;                                   
+           object-fit: cover;
+        }
+        .content{
+            width: 50%;
+            padding: 0;
+            position: relative;
+        }
+        .content p{
+            line-height: 2;
+            padding: 0 10px;
+            position: absolute;
+            bottom: 100px;
+            
+        }
+        .stage1 {
+            width: 100%;
+            height: 80vh; 
+            background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20251224/pngtree-empty-cinema-hall-with-rows-of-comfortable-seats-image_20919494.webp'); 
+            background-size: cover;
+            display: flex;
+            align-items: flex-end; 
+        }
+         .stage2 {
+            position: relative;
+            color: white;
+            padding: 40px;
+            max-width: 600px;
+            line-height: 1.4;
+        }
+        .stage2 h1 {
+            font-size: 2rem;
+            font-weight: 500px;
+            letter-spacing: 0.5px;
+            margin: 0;
+        }
+        .team{
+            text-align: center;
+            padding: 50px;
+            background-color:#e7e7da;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 20px;   
+
+        }
+        
+        .team h2{
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+        .teamcon{
+            display: grid;
+            grid-template-columns:1fr 1fr 1fr  ;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .teammember{
+            border-radius: 10px;
+            padding: 20px;
+            width: 220px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .teammember:hover{
+            transform:translateY(-10px)
+        }
+        .teammember img{
+           
+            gap: 20px;
+            width: 100%;
+            border-radius: 10px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        .teammember h3{
+            margin: 15px 0 5px;
+        }
+        .teammember p{
+            color: #777;
+            margin-bottom: 15px;
+        }
+        .icons a{
+            margin: 0 5px;
+            color: #555;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        .icons a:hover{
+            color: #efe9eb;
+        }
+        .iconscontainer{
+        display: flex;
+        gap: 15px;
+
+       }
+       .logo{
+        border-radius: 50%;
+        background-color: #f2f2f2;
+        height: 25px;
+        width: 25px;
+        overflow: hidden;
+        
+       }
+       .logo img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    
+       }
+       .logocont{
+        display: flex;
+        gap: 15px;
+        margin: 0 auto;
+        width: 110px;
+        height: 26px;
+       }
+        .block{
+            text-align: center;
+            align-items: center;
+            padding: 20px;
+            margin-top: 150px;
+            margin-bottom: 150px;
+
+           
+        }
+        .text{
+            font-size: 18px;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 35px;
+        }
+        .sign .name{
+          
+            font-size: 15px;
+            letter-spacing: 2px;
+            color: #777;
+        }
+        .sign .title{
+            font-size: 15px;
+            color: #777;
+            letter-spacing: 1px;
+        }
+        .grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+           
+            background-color: #ece8e5;  
+        }
+        .card{
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);   
+        }
+        .card img{
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+            transition: transform 1s ease;
+        }
+        .card img:hover{
+            transform: scale(1.1);
+        }
+        .date{
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 6px;
+        }
+        h3{
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        .cont{
+            text-align: center;
+            margin-top: 200px;
+            margin-bottom: 200px;
+        }
+        .cont h1{
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .cont .cta{
+            font-size: 1rem;
+            text-decoration: none;
+            color: #020a12;
+            border: 2px soloid #0f1010;
+            padding: 10px 20px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        footer{
+            background-color: #f9f9f9;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+        }
+        .footercont{
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+
+        .footersection h3{
+            font-size: 12px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .footersection ul{
+            list-style: none;
+            padding: 0;
+            font-size: 12px;
+        }
+       
+        
+        .footersection ul li{
+            margin-bottom: 8px;
+            font-size: 12px;
+        }
+        .footersection li{
+            text-decoration: underline;
+            color: #555;
+        }
+        .footersection li:hover{
+            color: #000;
+        }
+        .bottom{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+           font-size: 10px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <section class="start">
+    <div class="hero">
+        <nav>
+            <div class="log"> <b>BridgeArchitects</b> 
+            </div>
+            <ul class="nav-links">
+               <li><a href="#">|Home</a></li>
+                <li><a href="" >pages</a></li>
+                <li><a href="port.html">protfolio</a></li>
+                <li><a href="blog.html">blog</a></li>
+                <li><a href="contact.html">contact</a></li>
+            </ul>
+        </nav>
+       
+         <div class="main-text">
+            <div class="background"></div>
+            <h2>Wille house in Berg</h2>
+            <p>ARCHITECTURE</p>
+        </div>
+        
+
+    </section>
+
+
+
+    <section class="promo">
+        <div class="promo-text">
+           <h1>.ARCHITECT STUDIO</h1>
+            <p><b>>Architects excited about , affordability,
+                sustainability materials for every project and person
+           </b><br>
+            <a href="#" class="read-more">readmore</a>
+        </div>
+
+        <div class="image">
+            <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2022/11/h1-img-01.jpg"  alt="">
+            
+        </div>
+
+    </section>
+
+    <div class="arch">                            
+        <div class="col">
+            <h2><u>Design a perfect home <br>Download our brochure <br>
+             Ask us your questions our
+                <br> architure</u> </h2>
+            
+        </div>
+        <div class="col">
+            <h2>Urban Exteriors</h2>
+            <p>Purus sit amet vol utpat con sequat mauris <br>
+               nunc congue.Sed id semper risusin hend <br>rerit.
+               Facilisi etiam dig nissim diam quis <br>
+               enim. Quis auctor.</p>
+        </div>
+        <div class="col">
+            <h2>Cityscapes Buildings</h2>
+            <p>Purus sit amet vol utpat con sequat mauris <br>
+             nunc congue.Sed id semper risusin hend <br>rerit.
+             Facilisi etiam dig nissim diam quis <br>
+             enim. Quis auctor.</p>
+        </div>
+    </div>
+
+    <div class="work">
+        <div class="worktext">
+            <h2>.OUR WORK</h2>
+            <p>Check out our projects</p>
+        </div>
+        <div class="workimage">
+            <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2023/01/h1-port-img-03-1.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="bar">
+            <div class="verticaltext"><p>Planning</p></div>
+            <div class="verticaltext"><p>Exterior</p></div>
+            <div class="verticaltext"> <p>Residential</p></div>
+            <div class="verticaltext"> <p>Interior</p></div>
+            
+        </div>
+       <div class="bar">
+         <div class="center">
+            <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2022/12/h11-port-img-12-hover.jpg" alt="">
+        </div>
+        <div class="content">
+            <p>
+                Lorem ipsum dolor sit amet consectetur,<br> 
+                 adipisicing elit. Modi at iusto voluptas dolor <br>
+                 id facilis eius necessitatibus impedit. 
+            </p>
+            <a href="#" class="read-more">read-more</a>
+        </div>
+       </div>
+    </div>
+
+    <div class="stage1">
+    <div class="stage2">
+        <h1>The whimsical feel of Villa Esther<br> begins with the Neo-Modern <br>gateway in the style of Le Corbusier's <br>Villa Savoye.</h1>
+    </div>
+</div>
+
+    <div class="team">
+        
+        <div class="teamcon">
+            <div class="teammember">
+            <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2022/11/h1-team-img-01.jpg" alt="">
+            <h3>Robert Johnson</h3>
+            <p>CEO / Architect</p>
+          <div class="logocont">
+              <div class="logo"><img src="https://c8.alamy.com/comp/2T9WJB5/linkedin-design-logo-sign-symbol-vector-in-american-business-and-employment-oriented-online-service-operates-via-website-and-mobile-apps-social-media-2T9WJB5.jpg" alt=""></div>
+                <div class="logo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDkCpv6fJZ_2Tx-GLLFLMTNDySZEqUyPxD6g&s" alt=""></div>
+                <div class="logo"><img src="https://img.freepik.com/free-vector/twitter-new-2023-x-logo-white-background-vector_1017-45422.jpg?semt=ais_user_personalization&w=740&q=80" alt="">
+                </div>
+          </div>
+            </div>
+
+            <div class="teammember">
+                <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2022/11/h1-team-img-02.jpg" alt="">
+                <h3>Aida Betul</h3>
+                <p>Main Contractor</p>
+               <div class="logocont">
+                 <div class="logo"><img src="https://c8.alamy.com/comp/2T9WJB5/linkedin-design-logo-sign-symbol-vector-in-american-business-and-employment-oriented-online-service-operates-via-website-and-mobile-apps-social-media-2T9WJB5.jpg" alt=""></div>
+                <div class="logo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDkCpv6fJZ_2Tx-GLLFLMTNDySZEqUyPxD6g&s" alt=""></div>
+                <div class="logo"><img src="https://img.freepik.com/free-vector/twitter-new-2023-x-logo-white-background-vector_1017-45422.jpg?semt=ais_user_personalization&w=740&q=80" alt="">
+                </div>
+               </div>
+            </div>
+            <div class="teammember">
+                <h3><u>jobs and internships</u></h3>
+            </div>
+            <div class="teammember">
+                <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2022/11/h1-team-img-03.jpg" alt="">
+                <h3>Rebecca Wales</h3>
+                <p>CEO / Architect</p>
+                <div class="logocont">
+                    <div class="logo"><img src="https://c8.alamy.com/comp/2T9WJB5/linkedin-design-logo-sign-symbol-vector-in-american-business-and-employment-oriented-online-service-operates-via-website-and-mobile-apps-social-media-2T9WJB5.jpg" alt=""></div>
+                <div class="logo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDkCpv6fJZ_2Tx-GLLFLMTNDySZEqUyPxD6g&s" alt=""></div>
+                <div class="logo"><img src="https://img.freepik.com/free-vector/twitter-new-2023-x-logo-white-background-vector_1017-45422.jpg?semt=ais_user_personalization&w=740&q=80" alt="">
+                </div>
+                </div>
+                
+            </div>
+            <div class="teammember">
+                <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2022/11/h1-team-img-04.jpg" alt="">
+                <h3>Guillen</h3>
+                <p>CEO / Architect</p>
+                 <div class="logocont">
+                     <div class="logo"><img src="https://c8.alamy.com/comp/2T9WJB5/linkedin-design-logo-sign-symbol-vector-in-american-business-and-employment-oriented-online-service-operates-via-website-and-mobile-apps-social-media-2T9WJB5.jpg" alt=""></div>
+                <div class="logo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDkCpv6fJZ_2Tx-GLLFLMTNDySZEqUyPxD6g&s" alt=""></div>
+                <div class="logo"><img src="https://img.freepik.com/free-vector/twitter-new-2023-x-logo-white-background-vector_1017-45422.jpg?semt=ais_user_personalization&w=740&q=80" alt="">
+                </div>
+                 </div>
+               
+            </div>
+        </div>
+    </div>
+
+
+    <div class="block">
+        <p class="text">
+            Consuli norum eget magna.Quis varius quam quisqye id . <br>
+            Amet justo donec enim diamvulputate ut pharetra sit. <br>
+            nunc eget lorem dolor phatera len.
+        </p>
+        <p class="sign">
+            <span class="name">MIIKE NICHOLSON /</span>
+            <span class="title">ARCHITECT</span>
+        </p>
+    </div>
+
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2022/12/blog-4.jpg" alt="">
+            <p class="date">December 14, 2022 / INTERVIEWS</p>
+            <h3>Studio Hiroshi Cuisine And Bar Innovative Interior Vision</h3>
+        </div>
+        <div class="card">
+            <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2022/12/blog-3.jpg" alt="">
+            <p class="date">December 14, 2022 / INTERVIEWS</p>
+            <h3>Zara Madid speaking about Her Influence And Creative Vision</h3>
+        </div>
+        <div class="card">
+            <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2022/12/blog-2.jpg" alt="">
+            <p class="date">December 14, 2022 / INTERVIEWS</p>
+            <h3>Glass Wall Facade And How TO Design It With AluProfiles</h3>
+        </div>
+        <div class="card">
+            <img src="https://bridge499.qodeinteractive.com/wp-content/uploads/2022/12/blog-1.jpg" alt="">
+            <p class="date">December 14, 2022 / INTERVIEWS</p>
+            <h3>Coexisting With The Landscape Is The Main Rules</h3>
+        </div>
+    </div>
+
+        <div class="cont">
+            <h1>Let's make something beautiful together</h1>
+            <a href="contact" class="cta"><u>contact</u></a>
+        </div><hr>
+
+
+        <footer>
+            <div class="footercont"><h1>Bridge <br>Architects</h1>
+                <div class="footersection">
+                    <h3>SOCIAL</h3>
+                    <ul>
+                        <li>Instagram</li>
+                        <li>Behance</li>
+                        <li>Linkdin</li>
+                    </ul>
+                </div>
+                <div class="footersection">
+                    <h3>INFO</h3>
+                    <ul>
+                        <li>Contact</li>
+                        <li>Terms</li>
+                        <li>Studio</li>
+                    </ul>
+                </div>
+                  <div class="footersection">
+                    <h3>CONTACT</h3>
+                   <ul>
+                    <li>12 Terra Str,NY</li>
+                    <li>+585 889 9964</li>
+                    <li>bridge@example.com</li>
+                   </ul>
+                  </div>
+            </div>
+            <div class="bottom">
+                <p>&copy; 2024 QODEINTERACTIVE</p>
+            </div>
+        </footer>
+
+
+       
+</body>
+</html>
